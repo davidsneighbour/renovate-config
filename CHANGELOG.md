@@ -1,5 +1,19 @@
 # Changelog
 
+## [3.0.4](https://github.com/davidsneighbour/renovate-config/compare/v3.0.3...v3.0.4) (2026-12-21)
+
+### Fix
+
+* proper commit message scope ([dfe77fa](https://github.com/davidsneighbour/renovate-config/commit/dfe77fadf88768ef050d65e7c95808bae042c864))
+
+### Docs
+
+* **fix:** update license year ([2081fe6](https://github.com/davidsneighbour/renovate-config/commit/2081fe6fa240410be54d5af60b20779d66ef5f44))
+
+### Build
+
+* **deps:** update dependencies ([06b72a6](https://github.com/davidsneighbour/renovate-config/commit/06b72a69deb62794ff5af1685217b3a810a2198a))
+
 ## [3.0.3](https://github.com/davidsneighbour/renovate-config/compare/v3.0.2...v3.0.3) (2026-11-22)
 
 ### Build
