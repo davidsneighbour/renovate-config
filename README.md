@@ -20,7 +20,7 @@ Add a `renovate.json5` file to your repository root:
 This preset provides:
 
 - `config:best-practices` base preset
-- Semantic commit type set to `chore`
+- Dependency update subjects use `build(deps)`
 - Dependency Dashboard disabled
 - Scheduled updates on Friday and Saturday from 00:00-04:59 and 21:00-23:59 in the Asia/Bangkok timezone
 - Docker image digest pinning, keeping tags as the intended update stream
