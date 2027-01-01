@@ -20,7 +20,7 @@
     "release:config": "release-config-print"
   },
   "devDependencies": {
-    "@dnbhq/release-config": "2.0.1",
+    "@dnbhq/release-config": "2.0.3",
     "@release-it/conventional-changelog": "12.0.2",
     "release-it": "21.3.0"
   }
